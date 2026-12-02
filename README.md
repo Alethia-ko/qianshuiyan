@@ -2,6 +2,6 @@
 
 面向直播电商中小微主体的财税合规「预检」平台：上传经营台账（或使用演示样本），规则引擎执行风险扫描，输出风险大盘、单户风险明细、判例召回与体检报告导出。
 
-本仓库通过 GitHub Actions 自动同步主站静态产物并部署到 GitHub Pages。
+本仓库通过 GitHub Pages 托管发布。
 
-- 线上地址：<https://alethia-ko.github.io/qasui/>
+- 线上地址：<https://alethia-ko.github.io/qianshuiyan/>
